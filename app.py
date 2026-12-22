@@ -202,7 +202,7 @@ with prediction_tab:
                 unsafe_allow_html=True,
             )
             if ebm is None:
-                st.info("EBM model not found. Run `02_Vehicle_Price_Regression_Submission.ipynb` "
+                st.info("EBM model not found. Run `02_Vehicle_Price_Regression.ipynb` "
                         "to enable the EBM estimate and local explanation.")
             else:
                 ebm_prediction = float(ebm.predict(prepare_ebm_input(row))[0]) * EBM_PRICE_DIVISOR

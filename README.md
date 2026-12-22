@@ -4,8 +4,6 @@
 
 **Live demo (Streamlit Community Cloud):** <https://srilankavehiclepricepredictionproject-qpxf6lfrt2547rgriw7pir.streamlit.app/>
 
-** Video Demo: ** https://drive.google.com/file/d/1_2Awl_UKdrWlCneQfEKxiRI0w4JjrSSr/view?usp=sharing
-
 Two Jupyter notebooks and a Streamlit app. Notebook 01 cleans and explores the data; Notebook 02 trains, selects and tests six regressors (including a glass-box **Explainable Boosting Machine, EBM**) under one protocol and explains them with global and local XAI; the app serves the resulting price estimates and explanations.
 
 **Live app (Streamlit Community Cloud):** https://srilankavehiclepricepredictionproject-qpxf6lfrt2547rgriw7pir.streamlit.app/
@@ -16,13 +14,12 @@ Two Jupyter notebooks and a Streamlit app. Notebook 01 cleans and explores the d
 
 | File | What it contains |
 |---|---|
-| `01_Vehicle_Data_Cleaning_EDA_Submission.ipynb` | Original reorganized cleaning + EDA: inspect raw listings, normalize column names and values, detect/remove duplicates/anomalies, visualize cleaned dataset and export CSV. |
-| `02_Vehicle_Price_Regression_Submission.ipynb` | Modelling and XAI: input representations, six candidates (baseline, Decision Tree, Random Forest, XGBoost, LightGBM, EBM), validation comparison, group-aware tuning, selection, held-out test, error analysis, explainable AI (permutation importance for both models, EBM shape functions and a local explanation), model export and conclusions. |
+| `01_Vehicle_Data_Cleaning_EDA.ipynb` | Original reorganized cleaning + EDA: inspect raw listings, normalize column names and values, detect/remove duplicates/anomalies, visualize cleaned dataset and export CSV. |
+| `02_Vehicle_Price_Regression.ipynb` | Modelling and XAI: input representations, six candidates (baseline, Decision Tree, Random Forest, XGBoost, LightGBM, EBM), validation comparison, group-aware tuning, selection, held-out test, error analysis, explainable AI (permutation importance for both models, EBM shape functions and a local explanation), model export and conclusions. |
 | `app.py` | Self-contained Streamlit app: price estimate from the selected model, EBM estimate with its local explanation, permutation importance for both models, EBM term importance and shape functions, and test metrics for all candidates. |
 | `vehicle_ml_outputs/` | Cleaned CSV and everything Notebook 02 saves: both models (`trained_vehicle_price_model.pkl`, `ebm_vehicle_price_model.pkl`), validation/test metrics for all candidates, predictions, error bands, importance tables, EBM explanation outputs, figures and metadata. |
 | `requirements.txt` | Python dependencies, including `interpret-core==0.7.8`. |
 | `ikman-scrapes.csv` | Raw dataset: 10,388 used-car advertisements scraped from ikman.lk (vehicle attributes and asking price only; no personal data). |
-| `DEMO_VIDEO_4_MINUTES.md` | 3–5 minute demo outline. |
 | `Sri_Lanka_Vehicle_Price_Prediction_Report.pdf` | Final written report (PDF), including EBM results and XAI. Editable source: `Sri_Lanka_Vehicle_Price_Prediction_Report.docx`. |
 
 ## Run the project locally
