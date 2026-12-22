@@ -20,7 +20,6 @@ Two Jupyter notebooks and a Streamlit app. Notebook 01 cleans and explores the d
 | `vehicle_ml_outputs/` | Cleaned CSV and everything Notebook 02 saves: both models (`trained_vehicle_price_model.pkl`, `ebm_vehicle_price_model.pkl`), validation/test metrics for all candidates, predictions, error bands, importance tables, EBM explanation outputs, figures and metadata. |
 | `requirements.txt` | Python dependencies, including `interpret-core==0.7.8`. |
 | `ikman-scrapes.csv` | Raw dataset: 10,388 used-car advertisements scraped from ikman.lk (vehicle attributes and asking price only; no personal data). |
-| `Sri_Lanka_Vehicle_Price_Prediction_Report.pdf` | Final written report (PDF), including EBM results and XAI. Editable source: `Sri_Lanka_Vehicle_Price_Prediction_Report.docx`. |
 
 ## Run the project locally
 
